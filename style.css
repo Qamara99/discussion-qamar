@@ -1,0 +1,22 @@
+
+.card  .card-text{
+   
+    color: rgb(105, 193, 73);
+    font-size: 20px;
+}
+
+.card span{
+    color: rgb(183, 180, 180);
+    font-size: 16px;
+}
+
+.card .circle-1{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+.product{
+    margin-left: 5%;
+    margin-right: 5%;
+}
